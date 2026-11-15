@@ -153,9 +153,4 @@ features behind accounts.
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kursatfndk&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kursatfndk&layout=compact&hide_border=true" alt="Top languages" height="165">
-</p>
-
 <p align="center"><sub>Building quietly, shipping on Google Play. Questions or feedback: <a href="mailto:flowkit.team@gmail.com">flowkit.team@gmail.com</a></sub></p>
