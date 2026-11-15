@@ -35,7 +35,7 @@ features behind accounts.
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src="Projects/FlowKit%20Reklam.png" alt="FlowKit" width="100%"><br>
+      <p align="center"><img src="Projects/flowkit-phone.png" alt="FlowKit app" width="200"></p>
       <h3>FlowKit</h3>
       <img src="https://img.shields.io/badge/Live_on_Google_Play-16A34A?style=flat-square" alt="Live on Google Play"><br><br>
       29 everyday tools in one app: PDF compress, merge and split, document scanning, OCR,
@@ -44,7 +44,7 @@ features behind accounts.
       <a href="https://play.google.com/store/apps/details?id=com.flowkit.app">Get it on Google Play →</a>
     </td>
     <td width="33%" valign="top">
-      <img src="Projects/FlowKit%20Tracker%20logo.jpg" alt="FlowKit Tracker" width="96"><br>
+      <p align="center"><img src="Projects/tracker-phone.png" alt="FlowKit Tracker app" width="200"></p>
       <h3>FlowKit Tracker</h3>
       <img src="https://img.shields.io/badge/Preparing_for_release-2563EB?style=flat-square" alt="Preparing for release"><br><br>
       Receipts, warranties and renewal dates in one place: warranty and return deadlines,
@@ -53,7 +53,7 @@ features behind accounts.
       <sub><b>Flutter · Dart · Sembast · AES-256-GCM · ML Kit barcode &amp; OCR · Local notifications</b></sub>
     </td>
     <td width="33%" valign="top">
-      <img src="Projects/FlowKit%20Care%20logo.png" alt="FlowKit Care" width="96"><br>
+      <p align="center"><img src="Projects/care-phone.png" alt="FlowKit Care app" width="200"></p>
       <h3>FlowKit Care</h3>
       <img src="https://img.shields.io/badge/Closed_testing_soon-EA580C?style=flat-square" alt="Closed testing soon"><br><br>
       Battery, hardware and storage care: live battery lab, 80/20 charge alerts, cable test,
