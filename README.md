@@ -34,7 +34,7 @@ features behind accounts.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <p align="center"><img src="Projects/flowkit-phone.png" alt="FlowKit app" width="200"></p>
       <h3>FlowKit</h3>
       <img src="https://img.shields.io/badge/Live_on_Google_Play-16A34A?style=flat-square" alt="Live on Google Play"><br><br>
@@ -43,23 +43,35 @@ features behind accounts.
       <sub><b>Flutter · Dart · Kotlin · Google ML Kit · Play Billing · Syncfusion PDF</b></sub><br><br>
       <a href="https://play.google.com/store/apps/details?id=com.flowkit.app">Get it on Google Play →</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <p align="center"><img src="Projects/tracker-phone.png" alt="FlowKit Tracker app" width="200"></p>
       <h3>FlowKit Tracker</h3>
-      <img src="https://img.shields.io/badge/Preparing_for_release-2563EB?style=flat-square" alt="Preparing for release"><br><br>
+      <img src="https://img.shields.io/badge/Live_on_Google_Play-16A34A?style=flat-square" alt="Live on Google Play"><br><br>
       Receipts, warranties and renewal dates in one place: warranty and return deadlines,
       attachments, reminders and a home-screen widget. Local, encrypted vault with
       password-protected backups.<br><br>
-      <sub><b>Flutter · Dart · Sembast · AES-256-GCM · ML Kit barcode &amp; OCR · Local notifications</b></sub>
+      <sub><b>Flutter · Dart · Sembast · AES-256-GCM · ML Kit barcode &amp; OCR · Local notifications</b></sub><br><br>
+      <a href="https://play.google.com/store/apps/details?id=com.flowkit.tracker">Get it on Google Play →</a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <p align="center"><img src="Projects/care-phone.png" alt="FlowKit Care app" width="200"></p>
       <h3>FlowKit Care</h3>
-      <img src="https://img.shields.io/badge/Closed_testing_soon-EA580C?style=flat-square" alt="Closed testing soon"><br><br>
+      <img src="https://img.shields.io/badge/Preparing_for_release-2563EB?style=flat-square" alt="Preparing for release"><br><br>
       Battery, hardware and storage care: live battery lab, 80/20 charge alerts, cable test,
       10 hardware tests, duplicate finder and on-device photo and video compression. No internet
       permission at all.<br><br>
       <sub><b>Flutter · Dart · Kotlin platform channels · MediaStore · Media3 Transformer · sqflite</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><img src="Projects/guard-phone.png" alt="FlowKit Guard app" width="200"></p>
+      <h3>FlowKit Guard</h3>
+      <img src="https://img.shields.io/badge/In_closed_testing-EA580C?style=flat-square" alt="In closed testing"><br><br>
+      Digital first aid for Android: finds risky apps (installed outside a store, screen control,
+      SMS or notification access, hidden icons) and opens the right screen to remove them. Link,
+      message, email, QR and APK checks, plus step-by-step rescue guides. No internet permission.<br><br>
+      <sub><b>Flutter · Dart · Kotlin platform channels · PackageManager · ZXing · Quick Settings tile</b></sub>
     </td>
   </tr>
 </table>
