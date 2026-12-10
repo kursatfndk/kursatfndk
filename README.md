@@ -58,11 +58,12 @@ features behind accounts.
     <td width="50%" valign="top">
       <p align="center"><img src="Projects/care-phone.png" alt="FlowKit Care app" width="200"></p>
       <h3>FlowKit Care</h3>
-      <img src="https://img.shields.io/badge/Preparing_for_release-2563EB?style=flat-square" alt="Preparing for release"><br><br>
+      <img src="https://img.shields.io/badge/Live_on_Google_Play-16A34A?style=flat-square" alt="Live on Google Play"><br><br>
       Battery, hardware and storage care: live battery lab, 80/20 charge alerts, cable test,
       10 hardware tests, duplicate finder and on-device photo and video compression. No internet
       permission at all.<br><br>
-      <sub><b>Flutter · Dart · Kotlin platform channels · MediaStore · Media3 Transformer · sqflite</b></sub>
+      <sub><b>Flutter · Dart · Kotlin platform channels · MediaStore · Media3 Transformer · sqflite</b></sub><br><br>
+      <a href="https://play.google.com/store/apps/details?id=com.flowkit.care">Get it on Google Play →</a>
     </td>
     <td width="50%" valign="top">
       <p align="center"><img src="Projects/guard-phone.png" alt="FlowKit Guard app" width="200"></p>
